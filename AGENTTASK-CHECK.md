@@ -15,13 +15,7 @@ What the reading was: the text files were read by a program and in part by a rev
 | `skills/education-research` | no | yes | yes | unclear |
 | `skills/experimental-design` | no | no | no | no |
 | `skills/peer-review` | no | no | no | no |
-| `skills/research-ethics` | no | no | no | no |
-| `skills/research-grants` | yes | yes | yes | yes |
-| `skills/systematic-review` | no | yes | no | yes |
-| `skills/asreview-screening` | no | yes | no | yes |
-| `skills/education-research` | no | yes | yes | unclear |
-| `skills/experimental-design` | no | no | no | no |
-| `skills/peer-review` | no | no | no | no |
+| `skills/psychology-research` | no | yes | yes | no |
 | `skills/research-ethics` | no | no | no | no |
 | `skills/research-grants` | yes | yes | yes | yes |
 | `skills/systematic-review` | no | yes | no | yes |
